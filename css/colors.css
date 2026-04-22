@@ -1,0 +1,38 @@
+/* =========================================================
+   PALETA DE COLORES OFICIAL - MANOSAMICASA
+   ========================================================= */
+
+:root {
+  /* Colores principales */
+  --azul: #0057A0;        /* Color corporativo principal */
+  --verde: #4CAF50;       /* Color de apoyo y limpieza */
+  --naranja: #F57C00;     /* Color de acción y energía */
+  --gris: #666666;        /* Texto general */
+  --gris-claro: #f2f2f2;  /* Fondos suaves */
+
+  /* Tonos claros */
+  --azul-light: #4d8cc7;
+  --verde-light: #81d784;
+  --naranja-light: #ffad42;
+  --gris-light: #e0e0e0;
+
+  /* Tonos oscuros */
+  --azul-dark: #003d73;
+  --verde-dark: #357a38;
+  --naranja-dark: #bb4d00;
+  --gris-dark: #333333;
+
+  /* Estados interactivos */
+  --hover-azul: #006ac7;
+  --hover-verde: #5ecf63;
+  --hover-naranja: #ff8f00;
+
+  --active-azul: #004b82;
+  --active-verde: #3e8e41;
+  --active-naranja: #d96a00;
+
+  /* Sombras y bordes */
+  --shadow: rgba(0, 0, 0, 0.15);
+  --shadow-strong: rgba(0, 0, 0, 0.25);
+  --border: rgba(0, 0, 0, 0.1);
+}
